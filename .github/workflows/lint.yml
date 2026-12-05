@@ -31,7 +31,7 @@ jobs:
       - name: Install uv
         # An exact tag: setup-uv publishes no major tag to float on, so
         # Dependabot moves this one.
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           enable-cache: true
 
