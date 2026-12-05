@@ -29,8 +29,9 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Install uv
-        # SHA-pinned (v9.0.0): a tag can be moved, a commit cannot.
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        # An exact tag: setup-uv publishes no major tag to float on, so
+        # Dependabot moves this one.
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           enable-cache: true
 
